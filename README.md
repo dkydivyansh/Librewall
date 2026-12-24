@@ -6,6 +6,8 @@
 
 **The open-source, high-performance alternative to proprietary wallpaper engines.**
 
+LibreWall is transitioning from its current Python/Qt architecture to a native Rust core. The primary goals of this rewrite are to drastically reduce background resource usage (RAM/CPU), improve startup times, simplify distribution with self-contained native binaries, and establish a clean, maintainable foundation 
+
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![Platform](https://img.shields.io/badge/platform-Windows-lightgrey)](https://github.com/dkydivyansh/Librewall)
 [![Status](https://img.shields.io/badge/status-Active_Development-green)]()
